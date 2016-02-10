@@ -1,9 +1,33 @@
 # Item ID list
 #### Item types
 
-* 1-16  Pokeballs
-* 17-54 Medicine
-* 55-70 Battle Items
+* Pokeballs 
+  * 1-16  
+* Medicine 
+  * 17-54
+  * 134
+* Battle Items 
+  * 55-69
+* Collectibles
+  * 70-75
+  * 99-105
+  * 111
+* Usables
+  * 76-85
+  * 107-110
+* Hold
+  * 106
+  * 112
+  * 116-119
+  * 135-136
+* Filler(???)
+  * 113-115
+  * 120-133
+* Letters(stubbed?) 
+  * 137-148
+* Berrys 
+  * 149-212
+
 
 #### Item IDs
 
@@ -116,3 +140,126 @@
 |     |              |               |              |     |      |
 | 099 | ?            | Wurzelfossiel | collectibles | (?) | (✓)  | 
 | 100 | ?            | Klauenfossil  | collectibles | (?) | (✓)  |
+| 101 | ?            | Helixfossil   | collectibles | (?) | (✓)  |
+| 102 | ?            | Domfossiel    | collectibles | (?) | (✓)  | 
+| 103 | ?            | Albernstein   | collectibles | (?) | (✓)  |
+| 104 | ?            | Panzerfossiel | collectibles | (?) | (✓)  |
+| 105 | ?            | Kopffossiel   | collectibles | (?) | (✓)  |
+|     |              |               |              |     |      |
+| 106 | ?            | Steinknochen  | hold         | (?) | (✓)  |
+|     |              |               |              |     |      |
+| 107 | ?            | Leuchtstein   | usables      | (?) | (✓)  |
+| 108 | ?            | Finsterstein  | usables      | (?) | (✓)  |
+| 109 | ?            | Funkelstein   | usables      | (?) | (✓)  |
+| 110 | ?            | Ovaler Stein  | usables      | (?) | (✓)  |
+|     |              |               |              |     |      |
+| 111 | ?            | Spiritkern    | collectibles | (?) | (✓)  |
+|     |              |               |              |     |      |
+| 112 | ?            | Platinum-Orb  | hold         | (?) | (✓)  |
+|     |              |               |              |     |      |
+| 113 | ?            | ???           | filler       | (?) | (✓)  |
+| 114 | ?            | ???           | filler       | (?) | (✓)  |
+| 115 | ?            | ???           | filler       | (?) | (✓)  |
+|     |              |               |              |     |      |
+| 116 | ?            | Aquamodul     | hold         | (?) | (✓)  |
+| 117 | ?            | Blitzmodul    | hold         | (?) | (✓)  | 
+| 118 | ?            | Flammenmodul  | hold         | (?) | (✓)  | 
+| 119 | ?            | Gefriermodul  | hold         | (?) | (✓)  | 
+|     |              |               |              |     |      |
+| 120 | ?            | ???           | filler       | (?) | (✓)  | 
+| 121 | ?            | ???           | filler       | (?) | (✓)  | 
+| 122 | ?            | ???           | filler       | (?) | (✓)  | 
+| 123 | ?            | ???           | filler       | (?) | (✓)  | 
+| 124 | ?            | ???           | filler       | (?) | (✓)  | 
+| 125 | ?            | ???           | filler       | (?) | (✓)  | 
+| 126 | ?            | ???           | filler       | (?) | (✓)  | 
+| 127 | ?            | ???           | filler       | (?) | (✓)  | 
+| 128 | ?            | ???           | filler       | (?) | (✓)  | 
+| 129 | ?            | ???           | filler       | (?) | (✓)  | 
+| 130 | ?            | ???           | filler       | (?) | (✓)  | 
+| 131 | ?            | ???           | filler       | (?) | (✓)  | 
+| 132 | ?            | ???           | filler       | (?) | (✓)  | 
+| 133 | ?            | ???           | filler       | (?) | (✓)  | 
+|     |              |               |              |     |      |
+| 134 | ?            | Herzkonfekt   | medicine     | (?) | (✓)  |
+|     |              |               |              |     |      |
+| 135 | ?            | Adamant-Orb   | hold         | (?) | (✓)  |
+| 136 | ?            | Weiß-Orb      | hold         | (?) | (✓)  |
+|     |              |               |              |     |      |
+| 137 | ?            | Grußbrief     | letter       | (?) | (✓)  |
+| 138 | ?            | Faiblebrief   | letter       | (?) | (✓)  |
+| 139 | ?            | Einladebrief  | letter       | (?) | (✓)  |
+| 140 | ?            | Dankesbrief   | letter       | (?) | (✓)  |
+| 141 | ?            | Fragebrief    | letter       | (?) | (✓)  |
+| 142 | ?            | Insiderbrief  | letter       | (?) | (✓)  |
+| 143 | ?            | Rückbrief     | letter       | (?) | (✓)  |
+| 144 | ?            | Brückbrieg H  | letter       | (?) | (✓)  |
+| 145 | ?            | Brückbrief M  | letter       | (?) | (✓)  |
+| 146 | ?            | Brückbrief Z  | letter       | (?) | (✓)  |
+| 147 | ?            | Brückbrief D  | letter       | (?) | (✓)  |
+| 148 | ?            | Brückbrief W  | letter       | (?) | (✓)  |
+|     |              |               |              |     |      |
+| 149 | ?            | Amrenabeere   | berry        | (?) | (✓)  |
+| 150 | ?            | Maronbeere    | berry        | (?) | (✓)  |
+| 151 | ?            | Pirsifbeere   | berry        | (?) | (✓)  |
+| 152 | ?            | Fragiabeere   | berry        | (?) | (✓)  |
+| 153 | ?            | Wilbirbeere   | berry        | (?) | (✓)  |
+| 154 | ?            | Jonagobeere   | berry        | (?) | (✓)  |
+| 155 | ?            | Sinelbeere    | berry        | (?) | (✓)  |
+| 156 | ?            | Persimbeere   | berry        | (?) | (✓)  |
+| 157 | ?            | Prunusbeere   | berry        | (?) | (✓)  |
+| 158 | ?            | Tsitrubeere   | berry        | (?) | (✓)  |
+| 159 | ?            | Giefebeere    | berry        | (?) | (✓)  |
+| 160 | ?            | Wikibeere     | berry        | (?) | (✓)  |
+| 161 | ?            | Magobeere     | berry        | (?) | (✓)  |
+| 162 | ?            | Gauvebeere    | berry        | (?) | (✓)  |
+| 163 | ?            | Yapabeere     | berry        | (?) | (✓)  |
+| 164 | ?            | Himmihbeere   | berry        | (?) | (✓)  |
+| 165 | ?            | Morbbeere     | berry        | (?) | (✓)  |
+| 166 | ?            | Nanabbeere    | berry        | (?) | (✓)  |
+| 167 | ?            | Nirbebeere    | berry        | (?) | (✓)  |
+| 168 | ?            | Sananabeere   | berry        | (?) | (✓)  |
+| 169 | ?            | Granabeere    | berry        | (?) | (✓)  |
+| 170 | ?            | Setangbeere   | berry        | (?) | (✓)  |
+| 171 | ?            | Qualotbeere   | berry        | (?) | (✓)  |
+| 172 | ?            | Honmelbeere   | berry        | (?) | (✓)  |
+| 173 | ?            | Labrusbeere   | berry        | (?) | (✓)  |
+| 174 | ?            | Tamotbeere    | berry        | (?) | (✓)  |
+| 175 | ?            | Saimbeere     | berry        | (?) | (✓)  |
+| 176 | ?            | Magostbeere   | berry        | (?) | (✓)  |
+| 177 | ?            | Rabutabeere   | berry        | (?) | (✓)  |
+| 178 | ?            | Tronzibeere   | berry        | (?) | (✓)  |
+| 179 | ?            | Kiwanbeere    | berry        | (?) | (✓)  |
+| 180 | ?            | Pallmbeere    | berry        | (?) | (✓)  |
+| 181 | ?            | Wasmelbeere   | berry        | (?) | (✓)  |
+| 182 | ?            | Durinbeere    | berry        | (?) | (✓)  |
+| 183 | ?            | Myrtilbeere   | berry        | (?) | (✓)  |
+| 184 | ?            | Koakobeere    | berry        | (?) | (✓)  |
+| 185 | ?            | Foepasbeere   | berry        | (?) | (✓)  |
+| 186 | ?            | Kerzalbeere   | berry        | (?) | (✓)  |
+| 187 | ?            | Grindobeere   | berry        | (?) | (✓)  |
+| 188 | ?            | Kiroyabeere   | berry        | (?) | (✓)  |
+| 189 | ?            | Rospelbeere   | berry        | (?) | (✓)  |
+| 190 | ?            | Grarzbeere    | berry        | (?) | (✓)  |
+| 191 | ?            | Schukebeere   | berry        | (?) | (✓)  |
+| 192 | ?            | Kobabeere     | berry        | (?) | (✓)  |
+| 193 | ?            | Pyapabeere    | berry        | (?) | (✓)  | 
+| 194 | ?            | Tanigabeere   | berry        | (?) | (✓)  |
+| 195 | ?            | Chiaribeere   | berry        | (?) | (✓)  |
+| 196 | ?            | Zitarzbeere   | berry        | (?) | (✓)  |
+| 197 | ?            | Terirobeere   | berry        | (?) | (✓)  |
+| 198 | ?            | Burleobeere   | berry        | (?) | (✓)  |
+| 199 | ?            | Babiribeere   | berry        | (?) | (✓)  | 
+| 200 | ?            | Latchibeerel  | berry        | (?) | (✓)  |
+| 201 | ?            | Lydzibeere    | berry        | (?) | (✓)  |
+| 202 | ?            | Linganbeere   | berry        | (?) | (✓)  |
+| 203 | ?            | Salkabeere    | berry        | (?) | (✓)  |
+| 204 | ?            | Tahaybeere    | berry        | (?) | (✓)  |
+| 205 | ?            | Apikobeere    | berry        | (?) | (✓)  |
+| 206 | ?            | Lansatbeere   | berry        | (?) | (✓)  |
+| 207 | ?            | Krambobeere   | berry        | (?) | (✓)  |
+| 208 | ?            | Enigmabeere   | berry        | (?) | (✓)  |
+| 209 | ?            | Wunfrubeere   | berry        | (?) | (✓)  |
+| 210 | ?            | Eipfelbeere   | berry        | (?) | (✓)  |
+| 211 | ?            | Jabocabeere   | berry        | (?) | (✓)  |
+| 212 | ?            | Roselbeere    | berry        | (?) | (✓)  |
