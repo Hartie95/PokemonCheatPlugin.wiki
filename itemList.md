@@ -2,18 +2,25 @@
 #### Item types
 
 * Pokeballs 
-  * 1-16  
+  *   1- 16
+  * 492-500  
+  * 576
 * Medicine 
-  * 17-54
+  *  17-54
   * 134
+  * 504
+  * 565-570
+  * 592
+  * 645
+  * 708-709
 * Battle Items 
   * 55-69
 * Collectibles
-  * 70-75
-  * 99-105
+  * 70 - 75
+  * 99 -105
   * 111
 * Usables
-  * 76-85
+  *  76- 85
   * 107-110
 * Hold
   * 106
@@ -23,32 +30,35 @@
 * Filler(???)
   * 113-115
   * 120-133
+  * 426-427
 * Letters(stubbed?) 
   * 137-148
 * Berrys 
   * 149-212
+  * 470
+  * 686-688
 
 
 #### Item IDs
 
 | ID  | name            | German name   | ItemCategory | XY  | ORAS |
 | --- | --------------- | ------------- | ------------ | --- | ---- |
-| 001 | masterball      | Meisterball   | pokeballs    | (✓) | (✓)  |
-| 002 | ultraball       | Hyperball     | pokeballs    | (✓) | (✓)  | 
-| 003 | greatball       | Superball     | pokeballs    | (✓) | (✓)  |
-| 004 | pokeball        | Pokeball      | pokeballs    | (✓) | (✓)  |
-| 005 | ?               | Safariball    | pokeballs    | (✓) | (✓)  |
-| 006 | ?               | Netzball      | pokeballs    | (✓) | (✓)  |
-| 007 | ?               | Tauchball     | pokeballs    | (✓) | (✓)  |
-| 008 | ?               | Nestball      | pokeballs    | (✓) | (✓)  |
-| 009 | ?               | Wiederball    | pokeballs    | (✓) | (✓)  |
-| 010 | ?               | Timerball     | pokeballs    | (✓) | (✓)  |
-| 011 | ?               | Luxusball     | pokeballs    | (✓) | (✓)  |
-| 012 | ?               | Premierball   | pokeballs    | (✓) | (✓)  |
-| 013 | ?               | Finsterball   | pokeballs    | (✓) | (✓)  |
-| 014 | ?               | Heilball      | pokeballs    | (✓) | (✓)  |
-| 015 | ?               | Flottball     | pokeballs    | (✓) | (✓)  | 
-| 016 | ?               | Jubelball     | pokeballs    | (✓) | (✓)  | 
+| 001 | masterball      | Meisterball   | pokeball    | (✓) | (✓)  |
+| 002 | ultraball       | Hyperball     | pokeball    | (✓) | (✓)  | 
+| 003 | greatball       | Superball     | pokeball    | (✓) | (✓)  |
+| 004 | pokeball        | Pokeball      | pokeball    | (✓) | (✓)  |
+| 005 | ?               | Safariball    | pokeball    | (✓) | (✓)  |
+| 006 | ?               | Netzball      | pokeball    | (✓) | (✓)  |
+| 007 | ?               | Tauchball     | pokeball    | (✓) | (✓)  |
+| 008 | ?               | Nestball      | pokeball    | (✓) | (✓)  |
+| 009 | ?               | Wiederball    | pokeball    | (✓) | (✓)  |
+| 010 | ?               | Timerball     | pokeball    | (✓) | (✓)  |
+| 011 | ?               | Luxusball     | pokeball    | (✓) | (✓)  |
+| 012 | ?               | Premierball   | pokeball    | (✓) | (✓)  |
+| 013 | ?               | Finsterball   | pokeball    | (✓) | (✓)  |
+| 014 | ?               | Heilball      | pokeball    | (✓) | (✓)  |
+| 015 | ?               | Flottball     | pokeball    | (✓) | (✓)  | 
+| 016 | ?               | Jubelball     | pokeball    | (✓) | (✓)  | 
 |     |                 |               |              |     |      | 
 | 017 | ?               | Trank         | medicine     | (✓) | (✓)  | 
 | 018 | ?               | Gegengift     | medicine     | (✓) | (✓)  | 
