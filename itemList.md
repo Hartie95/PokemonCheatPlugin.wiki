@@ -37,6 +37,8 @@
   * 149-212
   * 470
   * 686-688
+* Sun & moon
+  * 776+
 
 
 #### Item IDs
@@ -885,3 +887,39 @@
 | 773 | Key Stone       |               | keyItems     | (X) | (✓)  |
 | 774 | Meteorite Shard |               | keyItems     | (X) | (✓)  |
 | 775 | Eon Flute       |               | keyItems     | (X) | (✓)  |
+|     |                 |               |              |     |      |
+| 776 0x307 |                 | Normium Z     | ?            | (X) | (X)  |
+| 777 |                 | Pyrium Z     | ?            | (X) | (X)  |
+| 778 |                 | Aquium Z     | ?            | (X) | (X)  |
+| 779 |                 | Voltium Z    | ?            | (X) | (X)  |
+| 780 |                 | Botanium Z   | ?            | (X) | (X)  |
+| 781 |                 | Glacium Z    | ?            | (X) | (X)  |
+| 782 |                 | Batalium Z   | ?            | (X) | (X)  |
+| 783 |                 | Toxium Z     | ?            | (X) | (X)  |
+| 784 |                 | Terrium Z    | ?            | (X) | (X)  |
+| 785 |                 | Aerium Z     | ?            | (X) | (X)  |
+| 786 |                 | Psium Z      | ?            | (X) | (X)  |
+| 787 |                 | Insectium Z  | ?            | (X) | (X)  |
+| 788 |                 | Petrium Z    | ?            | (X) | (X)  |
+| 789 |                 | Phantomium Z | ?            | (X) | (X)  |
+| 790 |                 | Dracium Z    | ?            | (X) | (X)  |
+| 791 |                 | Noctium Z    | ?            | (X) | (X)  |
+| 792 |                 | Metallium Z  | ?            | (X) | (X)  |
+| 793 |                 | Sylphium Z   | ?            | (X) | (X)  |
+| 794 |                 | Pikachium Z  | ?            | (X) | (X)  |
+| 795 |                 | Silberkronkorken | ?        | (X) | (X)  |
+| 796 |                 | Goldkronkorken   | ?        | (X) | (X)  |
+| 797 |                 | Z-Ring       | ?            | (X) | (X)  |
+| 798 |                 | Silvarronium Z   | ?        | (X) | (X)  |
+| 799 |                 | Fuegronium Z     | ?        | (X) | (X)  |
+| 800 0x320|            | Primarenium Z    | ?        | (X) | (X)  |
+| 801 |                 | Kapium Z     | ?            | (X) | (X)  |
+| 802 |                 | Marshadownium Z  | ?        | (X) | (X)  |
+| 803 |                 | A-Raichinium Z   | ?            | (X) | (X)  |
+| 804 |                 | Relaxonium Z   | ?            | (X) | (X)  |
+| 805 |                 | Evolium Z   | ?            | (X) | (X)  |
+| 806 |                 | Mewnium Z   | ?            | (X) | (X)  |
+| 807 |                 | Normium Z   | ?            | (X) | (X)  |
+| 808 |                 | Pyrium Z   | ?            | (X) | (X)  |
+| 809 |                 | Aquium Z   | ?            | (X) | (X)  |
+| 810 |                 | Voltinum Z   | ?            | (X) | (X)  |
