@@ -11,7 +11,7 @@
 ### Item (32-bit)
 IIIIMCCC 
 
-I = Item ID
-M = is multiuse bag?
-C = Item count
+* I = Item ID
+* M = is multiuse bag?
+* bC = Item count
 
