@@ -14,12 +14,13 @@
 
 ## Special Types
 ### Item (32-bit)
+```C
 typedef struct {
 	u32 id:10;
 	u32 count:10;
 	u32 isMultiuse:1;
 	u32 unknown:11;
 }
-
+```
 max Item ID: 920
 
